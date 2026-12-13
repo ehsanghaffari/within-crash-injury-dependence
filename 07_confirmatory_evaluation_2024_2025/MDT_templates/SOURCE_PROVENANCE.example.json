@@ -1,0 +1,13 @@
+{
+  "provider": "",
+  "source_reference": "",
+  "injury_code_dictionary": "",
+  "person_id_source": "",
+  "crash_person_count_source": "",
+  "crash_unit_count_source": "",
+  "unit_person_count_source": "",
+  "crash_K_A_count_source": "",
+  "motor_eligibility_source": "",
+  "partition_export_method": "",
+  "person_id_scope": "crash_unit"
+}

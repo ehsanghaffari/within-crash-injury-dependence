@@ -1,0 +1,60 @@
+{
+  "version": "1.1.0",
+  "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+  ],
+  "seed": 61723,
+  "threads": 8,
+  "device": "cpu",
+  "batch_elements": 500000,
+  "python": "3.10.11",
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.2",
+    "torch": "2.6.0+cu118",
+    "catboost": "1.2.10",
+    "psutil": "7.0.0"
+  },
+  "code": {
+    "run_pilot.py": "8ff0f6583ac1b74ab253725a1c1fab3358af31902dcb4a891cf429b36fda2eab",
+    "audit_source.py": "fe5aa6f841eab8ec2d357b429e213a1014b6350ef6491050b24e180140f6a047",
+    "FREEZE.md": "40e0b88e6216b364298447ea300bb5c5d7815880b1e0cdd527bfa024ea8c741b"
+  },
+  "inputs": {
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2016\\CRASH_2016.csv": "d073a1ba07c59b8e1d42554408e9fe1ed39ca51d5b1debd7cb56ba15da935e82",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2016\\PERSON_2016.csv": "e2c8ab39301dd33439fe7136c144be5e9ead70afda7a0e185b7b5c7ccea73a22",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2016\\VEHICLE_2016.csv": "e51b4c581833796d9237e6eab1a5a6a6db6c3c0541fd3d680fbfdec763f449ce",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2016\\ROADWAY_2016.csv": "507d8ceb15b9a6d3309d78dc6e8aa682e5a759331905c83c6eed08c6b5c2c8c3",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2017\\CRASH_2017.csv": "2fe130e79db2acfd6f7b3aa9621094327c0d445362a685233978ed11bc4539ff",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2017\\PERSON_2017.csv": "fa7b98ecfedafd36dbef3594a96ac11e9259f223d7c49bf9c9078ee0dcb0ccc7",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2017\\VEHICLE_2017.csv": "739ff471ec30e28be6d4badd78f65984d7aa7ba342dfbc324263322f77a91643",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2017\\ROADWAY_2017.csv": "3011089ea656f3f3b6de881a456604c5792d5f53efe1b2655f59353e7bc1738b",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2018\\CRASH_2018.csv": "bb8d9a70e952e162962f4a5bb68f5ac1c9dfb46ed36b922afe37cc697f4605b2",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2018\\PERSON_2018.csv": "7e7f7be6e38f4f67554eaa6954972e93b80a8dcb63b1eb45ae7f934a80468d08",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2018\\VEHICLE_2018.csv": "5c96535f1ff33b346ac74b3ccab369ec6393f382ffe8aadbf4ce4edd5f827f6a",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2018\\ROADWAY_2018.csv": "df64bc4455ad9f1665f3bdf42d9ad75528f2e28946c94254dc91d204597ffe3c",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2019\\CRASH_2019.csv": "10223f6afb1363213ebe38feff20e45687c1c2d14290487a4b519f56d3581d11",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2019\\PERSON_2019.csv": "86f992bdb0b9d2fe545e2056455b93cdaedc5f42d4c98a70298d62dfe0fdf2f0",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2019\\VEHICLE_2019.csv": "3b75104e9abd836a806b13a6e9b11c8fff2ec3e76e597fcb791b83d002932434",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2019\\ROADWAY_2019.csv": "5a79e4550e408a54df39dcf82e5a2caaf84a179d53f9ab67af616d0d236f7afe",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2020\\CRASH_2020.csv": "a7183b3c9796f244df7bb84d0df93eb558aa8eda5241fd916bf2a07452c7a001",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2020\\PERSON_2020.csv": "c057acaf5f7db0af6820d0fdad517a9bbba6f42012295fa911b249e3d3c8bcde",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2020\\VEHICLE_2020.csv": "061c0b5851e2ada43536f52c8172a9aee816a41904ac6b00dc85c984ab1cc877",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2020\\ROADWAY_2020.csv": "6ab56571615b08aa98aa9f34080efc051d2e88a1741ec61df44f0bfa1e765b4b",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2021\\CRASH_2021.csv": "2c0279541c874ad2ec7b898059d2c1170a865b6e12287834b6acb0f42607aba9",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2021\\PERSON_2021.csv": "012f92fb682cf4d39eb72d14be5bf0846289fec94e8ca6cc195b3974dfa01e70",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2021\\VEHICLE_2021.csv": "792f7ddef72553db578f1090dcc4de61fb81fa8f1ee8b871df4c8eaac5fa8a46",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2021\\ROADWAY_2021.csv": "17d1c51eed03a1d30dfa8534ecb6c24abf1f713116da330590a7e70e29ac0364",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2022\\CRASH_2022.csv": "a4d2ee68384ea40374ddc5480f979335030da6614e45abeee4fe017a384af79b",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2022\\PERSON_2022.csv": "a2ea52e09be2ce2c1c123d623c2f794918a71375076623a8efb5aacaef14647c",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2022\\VEHICLE_2022.csv": "89c087d49456eb69116e6d2d07b03db9d6eb8b3d2eaab87eccbb0a7741a902ee",
+    "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2022\\ROADWAY_2022.csv": "a701cd5d19c93dcb06661960c600ab44e92477951cbfaa1ea6b5734d4d8d139f"
+  }
+}

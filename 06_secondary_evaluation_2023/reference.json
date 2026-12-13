@@ -1,0 +1,863 @@
+{
+  "source_metadata": {
+    "version": "1.1.0",
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022
+    ],
+    "seed": 61723,
+    "threads": 8,
+    "device": "cpu",
+    "batch_elements": 500000,
+    "python": "3.10.11",
+    "packages": {
+      "numpy": "2.2.6",
+      "pandas": "2.2.3",
+      "scipy": "1.15.2",
+      "torch": "2.6.0+cu118",
+      "catboost": "1.2.10",
+      "psutil": "7.0.0"
+    },
+    "code": {
+      "run_pilot.py": "8ff0f6583ac1b74ab253725a1c1fab3358af31902dcb4a891cf429b36fda2eab",
+      "audit_source.py": "fe5aa6f841eab8ec2d357b429e213a1014b6350ef6491050b24e180140f6a047",
+      "FREEZE.md": "40e0b88e6216b364298447ea300bb5c5d7815880b1e0cdd527bfa024ea8c741b"
+    },
+    "inputs": {
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2016\\CRASH_2016.csv": "d073a1ba07c59b8e1d42554408e9fe1ed39ca51d5b1debd7cb56ba15da935e82",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2016\\PERSON_2016.csv": "e2c8ab39301dd33439fe7136c144be5e9ead70afda7a0e185b7b5c7ccea73a22",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2016\\VEHICLE_2016.csv": "e51b4c581833796d9237e6eab1a5a6a6db6c3c0541fd3d680fbfdec763f449ce",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2016\\ROADWAY_2016.csv": "507d8ceb15b9a6d3309d78dc6e8aa682e5a759331905c83c6eed08c6b5c2c8c3",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2017\\CRASH_2017.csv": "2fe130e79db2acfd6f7b3aa9621094327c0d445362a685233978ed11bc4539ff",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2017\\PERSON_2017.csv": "fa7b98ecfedafd36dbef3594a96ac11e9259f223d7c49bf9c9078ee0dcb0ccc7",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2017\\VEHICLE_2017.csv": "739ff471ec30e28be6d4badd78f65984d7aa7ba342dfbc324263322f77a91643",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2017\\ROADWAY_2017.csv": "3011089ea656f3f3b6de881a456604c5792d5f53efe1b2655f59353e7bc1738b",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2018\\CRASH_2018.csv": "bb8d9a70e952e162962f4a5bb68f5ac1c9dfb46ed36b922afe37cc697f4605b2",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2018\\PERSON_2018.csv": "7e7f7be6e38f4f67554eaa6954972e93b80a8dcb63b1eb45ae7f934a80468d08",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2018\\VEHICLE_2018.csv": "5c96535f1ff33b346ac74b3ccab369ec6393f382ffe8aadbf4ce4edd5f827f6a",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2018\\ROADWAY_2018.csv": "df64bc4455ad9f1665f3bdf42d9ad75528f2e28946c94254dc91d204597ffe3c",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2019\\CRASH_2019.csv": "10223f6afb1363213ebe38feff20e45687c1c2d14290487a4b519f56d3581d11",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2019\\PERSON_2019.csv": "86f992bdb0b9d2fe545e2056455b93cdaedc5f42d4c98a70298d62dfe0fdf2f0",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2019\\VEHICLE_2019.csv": "3b75104e9abd836a806b13a6e9b11c8fff2ec3e76e597fcb791b83d002932434",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2019\\ROADWAY_2019.csv": "5a79e4550e408a54df39dcf82e5a2caaf84a179d53f9ab67af616d0d236f7afe",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2020\\CRASH_2020.csv": "a7183b3c9796f244df7bb84d0df93eb558aa8eda5241fd916bf2a07452c7a001",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2020\\PERSON_2020.csv": "c057acaf5f7db0af6820d0fdad517a9bbba6f42012295fa911b249e3d3c8bcde",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2020\\VEHICLE_2020.csv": "061c0b5851e2ada43536f52c8172a9aee816a41904ac6b00dc85c984ab1cc877",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2020\\ROADWAY_2020.csv": "6ab56571615b08aa98aa9f34080efc051d2e88a1741ec61df44f0bfa1e765b4b",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2021\\CRASH_2021.csv": "2c0279541c874ad2ec7b898059d2c1170a865b6e12287834b6acb0f42607aba9",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2021\\PERSON_2021.csv": "012f92fb682cf4d39eb72d14be5bf0846289fec94e8ca6cc195b3974dfa01e70",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2021\\VEHICLE_2021.csv": "792f7ddef72553db578f1090dcc4de61fb81fa8f1ee8b871df4c8eaac5fa8a46",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2021\\ROADWAY_2021.csv": "17d1c51eed03a1d30dfa8534ecb6c24abf1f713116da330590a7e70e29ac0364",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2022\\CRASH_2022.csv": "a4d2ee68384ea40374ddc5480f979335030da6614e45abeee4fe017a384af79b",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2022\\PERSON_2022.csv": "a2ea52e09be2ce2c1c123d623c2f794918a71375076623a8efb5aacaef14647c",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2022\\VEHICLE_2022.csv": "89c087d49456eb69116e6d2d07b03db9d6eb8b3d2eaab87eccbb0a7741a902ee",
+      "<PROJECT_ROOT>\\Dataset\\PennDot\\Statewide_2022\\ROADWAY_2022.csv": "a701cd5d19c93dcb06661960c600ab44e92477951cbfaa1ea6b5734d4d8d139f"
+    }
+  },
+  "source_hashes": {
+    "M1_model.pkl": "353eaced1588aa748dd6efd0d2ec9e4b113c996a62dfb71a028f2f63ec2fd26b",
+    "M1_calibration.pkl": "c463a4eec3ccae52cd2faeb94891128a91fc30cb557d800351cdf07916f20598",
+    "M2_model.pkl": "feedc679be376ac00d6a8b188ccdea8bf7000d3497a3599d9b643b5916fdea9d",
+    "M2_calibration.pkl": "701f073ad8e6b244744c5aa6298cf3b754be1dad48c70c334489df8869ad568b",
+    "C1_model.pkl": "13ef9305e979e4f0f9b49f445404c1c2c60306c172a840e1cc3236ed4c1d5bbf",
+    "C1_calibration.pkl": "0b0a9824ba3699470d461cdb1f9e2c095906cbfd725b02bde1dcb647bf39be34",
+    "M2_restraint_model.pkl": "27decf2aa67a8e581f8e416d8881a76fc1d55404925d73cb387bc11176f9454e",
+    "M2_restraint_calibration.pkl": "0304726d612337c2d62d8263b37d850117135a22da47c2e313b5265263e77905",
+    "M2_no2020_model.pkl": "7f2189773b55ed84b2004127e38bc0e98792126c063bd17bb420df76ec176bd7",
+    "M2_no2020_calibration.pkl": "143b3eced625a6295fafa6d3fd6d896bac350d66505da226121eb7225e9dfd1c",
+    "M2_expanded_model.pkl": "e75a3bba849a37f8181a1dcf938deed1d9ad0178f974245b6548110f137d260b",
+    "M2_expanded_calibration.pkl": "c55fb463596200d098e52a5fddb4724aaa858e12aa3806f1e8301d4a04eeede5",
+    "prep_2022.pkl": "4569e13c2ce75298912a2f3bba3e0d553d5e8b4b70f0be420697d9b50592d05c",
+    "M2_D1.pkl": "988e58e0ae51497dedd5d00e56112541769c68b11852f343cf92867f1f2b3d52",
+    "M2_D2.pkl": "7b1a7c22531c6423b6662be4726dae6997adfef8fff30644f0c66024f33a5128",
+    "M2_restraint_D1.pkl": "d1456ed72f67b48739354e06158150f1837f7d059a24ddf91b1db0695c187376",
+    "M2_restraint_D2.pkl": "771cdb0ae1ae5a1affec12d18980675c92bf9e8bdd537ada19eedddd24e23c65",
+    "M2_no2020_D1.pkl": "fd14e5e6f11a2bc03dbd129f67cec291d62deaac45bc6d817718e3704272e369",
+    "M2_no2020_D2.pkl": "63cf0aca9e2328733780708961f68478e81e55e4156c4771527de386d1f372a7",
+    "M2_expanded_D1.pkl": "f2142cc6b7f2660f42756bd05aa0cd051a20ea48eb1d184a2d4f280f8727def4",
+    "M2_expanded_D2.pkl": "4ebc19d172c8e992f680d277dbb5af0e6dd8d113beb8124add328e1160d0ea15",
+    "M2_D3.pkl": "546f7d61d5d68ee9fedb41b8e89d857c86879791568ef58bdcc10911ae0bc92c",
+    "prep_2016.pkl": "01ee20d616b892dbea8ac0006c824b6d12b9940705ae0783c95ded31fb162932",
+    "prep_2017.pkl": "14e9b3523982afaf2ab06829fbff05d26e967d8327a2e97bc11f000d953f4c2d",
+    "prep_2018.pkl": "8cfbfbc47a1593755c3e776bc1dd63707356754582b17fe6d3143bc47746b8dd",
+    "prep_2019.pkl": "c6505b4437f540e8ee2143d53f6c5b5ce98e78c056c35beade1c66a41317e054",
+    "prep_2020.pkl": "fae9d515dafbee276604ebb40ad63d0def991e677f75a171c216faeee01e4684",
+    "prep_2021.pkl": "e0f6abcd04747ae0474582f1aef6f67442c63adb2c476bfbf45373ed5adc397c",
+    "split_2021.csv": "41e4fc8ec6bf7474a750a00d1dffc2d822d17ddd9b1b86d6cf8f3fa3c2f17703"
+  },
+  "step5_metadata": {
+    "version": "step5-1.1",
+    "source": "<PROJECT_ROOT>\\Paper\\PennDot_MDT\\Output\\Phase_1_4_Dependence_Pilot\\44bca156a94191b0",
+    "source_hashes": {
+      "prep_2016.pkl": "01ee20d616b892dbea8ac0006c824b6d12b9940705ae0783c95ded31fb162932",
+      "prep_2017.pkl": "14e9b3523982afaf2ab06829fbff05d26e967d8327a2e97bc11f000d953f4c2d",
+      "prep_2018.pkl": "8cfbfbc47a1593755c3e776bc1dd63707356754582b17fe6d3143bc47746b8dd",
+      "prep_2019.pkl": "c6505b4437f540e8ee2143d53f6c5b5ce98e78c056c35beade1c66a41317e054",
+      "prep_2020.pkl": "fae9d515dafbee276604ebb40ad63d0def991e677f75a171c216faeee01e4684",
+      "prep_2021.pkl": "e0f6abcd04747ae0474582f1aef6f67442c63adb2c476bfbf45373ed5adc397c",
+      "prep_2022.pkl": "4569e13c2ce75298912a2f3bba3e0d553d5e8b4b70f0be420697d9b50592d05c",
+      "M2_expanded_model.pkl": "e75a3bba849a37f8181a1dcf938deed1d9ad0178f974245b6548110f137d260b",
+      "M2_expanded_calibration.pkl": "c55fb463596200d098e52a5fddb4724aaa858e12aa3806f1e8301d4a04eeede5",
+      "M2_expanded_D1.pkl": "f2142cc6b7f2660f42756bd05aa0cd051a20ea48eb1d184a2d4f280f8727def4",
+      "M2_expanded_D2.pkl": "4ebc19d172c8e992f680d277dbb5af0e6dd8d113beb8124add328e1160d0ea15",
+      "split_2021.csv": "41e4fc8ec6bf7474a750a00d1dffc2d822d17ddd9b1b86d6cf8f3fa3c2f17703"
+    },
+    "code": {
+      "run_step5.py": "a49f6faa868dc1a6f6a53c04137bc94f9ff03e88692c5200bff73c4d94cca483",
+      "run_pilot.py": "8ff0f6583ac1b74ab253725a1c1fab3358af31902dcb4a891cf429b36fda2eab",
+      "run_recovery.py": "fe1bfe4373ea10e74a3451721e9ff02b5b4448e13ffaeb86741f5e5d2bc6173a",
+      "audit_source.py": "fe5aa6f841eab8ec2d357b429e213a1014b6350ef6491050b24e180140f6a047",
+      "step5_reference.json": "5b65f84bab1345d0d2ff56f8f1fcd58e48cac525333b79e505290b47d1e713b0",
+      "expected_source_metadata.json": "e028dbb9873e325e8fcce3bbe9b1b3e3c8d29c410f70451ff76078f28a9c77e8",
+      "STEP5_FREEZE.md": "1b445a947d96ea68d7099abedd073270cc89277a3f2e5e9252a8cc052861757d"
+    },
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022
+    ],
+    "device": "cuda",
+    "quadrature_device": "cpu",
+    "threads": 8,
+    "batch_elements": 500000,
+    "seeds": [
+      61723,
+      61724,
+      61725
+    ],
+    "epochs": 20,
+    "batch": 256,
+    "python": "3.10.11",
+    "packages": {
+      "numpy": "2.2.6",
+      "pandas": "2.2.3",
+      "scipy": "1.15.2",
+      "torch": "2.6.0+cu118",
+      "catboost": "1.2.10",
+      "psutil": "7.0.0"
+    },
+    "raw_data_access": false,
+    "platform": "Windows-10-10.0.26300-SP0",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 3090",
+      "capability": [
+        8,
+        6
+      ],
+      "torch_cuda": "11.8"
+    }
+  },
+  "pilot_metrics": [
+    {
+      "model": "M2_IND",
+      "population": "all",
+      "metric": "joint_nll",
+      "value": 0.1922762114865365,
+      "n": 96230
+    },
+    {
+      "model": "M2_IND",
+      "population": "all",
+      "metric": "count_RPS",
+      "value": 0.0451751194401182,
+      "n": 96230
+    },
+    {
+      "model": "M2_IND",
+      "population": "all",
+      "metric": "any_Brier",
+      "value": 0.0382248848354419,
+      "n": 96230
+    },
+    {
+      "model": "M2_IND",
+      "population": "all",
+      "metric": "multiple_Brier",
+      "value": 0.0052904985751024,
+      "n": 96230
+    },
+    {
+      "model": "M2_IND",
+      "population": "all",
+      "metric": "expected_count_MAE",
+      "value": 0.0894722156061139,
+      "n": 96230
+    },
+    {
+      "model": "M2_IND",
+      "population": "all",
+      "metric": "mean_p_any",
+      "value": 0.055355602644764,
+      "n": 96230
+    },
+    {
+      "model": "M2_IND",
+      "population": "all",
+      "metric": "observed_any",
+      "value": 0.047667047698223,
+      "n": 96230
+    },
+    {
+      "model": "M2_IND",
+      "population": "multi",
+      "metric": "joint_nll",
+      "value": 0.2226523474555914,
+      "n": 61398
+    },
+    {
+      "model": "M2_IND",
+      "population": "multi",
+      "metric": "count_RPS",
+      "value": 0.0515903665052148,
+      "n": 61398
+    },
+    {
+      "model": "M2_IND",
+      "population": "multi",
+      "metric": "any_Brier",
+      "value": 0.0406971602768685,
+      "n": 61398
+    },
+    {
+      "model": "M2_IND",
+      "population": "multi",
+      "metric": "multiple_Brier",
+      "value": 0.008291877225351,
+      "n": 61398
+    },
+    {
+      "model": "M2_IND",
+      "population": "multi",
+      "metric": "expected_count_MAE",
+      "value": 0.1003237669606805,
+      "n": 61398
+    },
+    {
+      "model": "M2_IND",
+      "population": "multi",
+      "metric": "mean_p_any",
+      "value": 0.0610836308099363,
+      "n": 61398
+    },
+    {
+      "model": "M2_IND",
+      "population": "multi",
+      "metric": "observed_any",
+      "value": 0.0513371771067461,
+      "n": 61398
+    },
+    {
+      "model": "M2_D1",
+      "population": "all",
+      "metric": "joint_nll",
+      "value": 0.1815984587930915,
+      "n": 96230
+    },
+    {
+      "model": "M2_D1",
+      "population": "all",
+      "metric": "count_RPS",
+      "value": 0.0446799471370456,
+      "n": 96230
+    },
+    {
+      "model": "M2_D1",
+      "population": "all",
+      "metric": "any_Brier",
+      "value": 0.0379096239100722,
+      "n": 96230
+    },
+    {
+      "model": "M2_D1",
+      "population": "all",
+      "metric": "multiple_Brier",
+      "value": 0.0051732798622137,
+      "n": 96230
+    },
+    {
+      "model": "M2_D1",
+      "population": "all",
+      "metric": "expected_count_MAE",
+      "value": 0.0894722156061137,
+      "n": 96230
+    },
+    {
+      "model": "M2_D1",
+      "population": "all",
+      "metric": "mean_p_any",
+      "value": 0.0495842588325237,
+      "n": 96230
+    },
+    {
+      "model": "M2_D1",
+      "population": "all",
+      "metric": "observed_any",
+      "value": 0.047667047698223,
+      "n": 96230
+    },
+    {
+      "model": "M2_D1",
+      "population": "multi",
+      "metric": "joint_nll",
+      "value": 0.205916946600674,
+      "n": 61398
+    },
+    {
+      "model": "M2_D1",
+      "population": "multi",
+      "metric": "count_RPS",
+      "value": 0.0508142755783983,
+      "n": 61398
+    },
+    {
+      "model": "M2_D1",
+      "population": "multi",
+      "metric": "any_Brier",
+      "value": 0.0402030471323308,
+      "n": 61398
+    },
+    {
+      "model": "M2_D1",
+      "population": "multi",
+      "metric": "multiple_Brier",
+      "value": 0.0081081585905214,
+      "n": 61398
+    },
+    {
+      "model": "M2_D1",
+      "population": "multi",
+      "metric": "expected_count_MAE",
+      "value": 0.1003237669606803,
+      "n": 61398
+    },
+    {
+      "model": "M2_D1",
+      "population": "multi",
+      "metric": "mean_p_any",
+      "value": 0.0520381176816278,
+      "n": 61398
+    },
+    {
+      "model": "M2_D1",
+      "population": "multi",
+      "metric": "observed_any",
+      "value": 0.0513371771067461,
+      "n": 61398
+    },
+    {
+      "model": "M2_D2",
+      "population": "all",
+      "metric": "joint_nll",
+      "value": 0.1807253727378203,
+      "n": 96230
+    },
+    {
+      "model": "M2_D2",
+      "population": "all",
+      "metric": "count_RPS",
+      "value": 0.0446762262867741,
+      "n": 96230
+    },
+    {
+      "model": "M2_D2",
+      "population": "all",
+      "metric": "any_Brier",
+      "value": 0.0379049009392816,
+      "n": 96230
+    },
+    {
+      "model": "M2_D2",
+      "population": "all",
+      "metric": "multiple_Brier",
+      "value": 0.0051783649878252,
+      "n": 96230
+    },
+    {
+      "model": "M2_D2",
+      "population": "all",
+      "metric": "expected_count_MAE",
+      "value": 0.0894722156061137,
+      "n": 96230
+    },
+    {
+      "model": "M2_D2",
+      "population": "all",
+      "metric": "mean_p_any",
+      "value": 0.0495228508206506,
+      "n": 96230
+    },
+    {
+      "model": "M2_D2",
+      "population": "all",
+      "metric": "observed_any",
+      "value": 0.047667047698223,
+      "n": 96230
+    },
+    {
+      "model": "M2_D2",
+      "population": "multi",
+      "metric": "joint_nll",
+      "value": 0.2045485458205388,
+      "n": 61398
+    },
+    {
+      "model": "M2_D2",
+      "population": "multi",
+      "metric": "count_RPS",
+      "value": 0.050808443834341,
+      "n": 61398
+    },
+    {
+      "model": "M2_D2",
+      "population": "multi",
+      "metric": "any_Brier",
+      "value": 0.0401956447498562,
+      "n": 61398
+    },
+    {
+      "model": "M2_D2",
+      "population": "multi",
+      "metric": "multiple_Brier",
+      "value": 0.0081161285836415,
+      "n": 61398
+    },
+    {
+      "model": "M2_D2",
+      "population": "multi",
+      "metric": "expected_count_MAE",
+      "value": 0.1003237669606803,
+      "n": 61398
+    },
+    {
+      "model": "M2_D2",
+      "population": "multi",
+      "metric": "mean_p_any",
+      "value": 0.0519418719898699,
+      "n": 61398
+    },
+    {
+      "model": "M2_D2",
+      "population": "multi",
+      "metric": "observed_any",
+      "value": 0.0513371771067461,
+      "n": 61398
+    },
+    {
+      "model": "M2_expanded_IND",
+      "population": "all",
+      "metric": "joint_nll",
+      "value": 0.1690241267678235,
+      "n": 96230
+    },
+    {
+      "model": "M2_expanded_IND",
+      "population": "all",
+      "metric": "count_RPS",
+      "value": 0.0412079530313956,
+      "n": 96230
+    },
+    {
+      "model": "M2_expanded_IND",
+      "population": "all",
+      "metric": "any_Brier",
+      "value": 0.0348159751077465,
+      "n": 96230
+    },
+    {
+      "model": "M2_expanded_IND",
+      "population": "all",
+      "metric": "multiple_Brier",
+      "value": 0.0047866246808885,
+      "n": 96230
+    },
+    {
+      "model": "M2_expanded_IND",
+      "population": "all",
+      "metric": "expected_count_MAE",
+      "value": 0.0810236223961777,
+      "n": 96230
+    },
+    {
+      "model": "M2_expanded_IND",
+      "population": "all",
+      "metric": "mean_p_any",
+      "value": 0.0545352296329276,
+      "n": 96230
+    },
+    {
+      "model": "M2_expanded_IND",
+      "population": "all",
+      "metric": "observed_any",
+      "value": 0.047667047698223,
+      "n": 96230
+    },
+    {
+      "model": "M2_expanded_IND",
+      "population": "multi",
+      "metric": "joint_nll",
+      "value": 0.1966330352172068,
+      "n": 61398
+    },
+    {
+      "model": "M2_expanded_IND",
+      "population": "multi",
+      "metric": "count_RPS",
+      "value": 0.0469691816168999,
+      "n": 61398
+    },
+    {
+      "model": "M2_expanded_IND",
+      "population": "multi",
+      "metric": "any_Brier",
+      "value": 0.036950939400659,
+      "n": 61398
+    },
+    {
+      "model": "M2_expanded_IND",
+      "population": "multi",
+      "metric": "multiple_Brier",
+      "value": 0.0075021481651177,
+      "n": 61398
+    },
+    {
+      "model": "M2_expanded_IND",
+      "population": "multi",
+      "metric": "expected_count_MAE",
+      "value": 0.0907152406144514,
+      "n": 61398
+    },
+    {
+      "model": "M2_expanded_IND",
+      "population": "multi",
+      "metric": "mean_p_any",
+      "value": 0.060020455016645,
+      "n": 61398
+    },
+    {
+      "model": "M2_expanded_IND",
+      "population": "multi",
+      "metric": "observed_any",
+      "value": 0.0513371771067461,
+      "n": 61398
+    },
+    {
+      "model": "M2_expanded_D1",
+      "population": "all",
+      "metric": "joint_nll",
+      "value": 0.161541739203947,
+      "n": 96230
+    },
+    {
+      "model": "M2_expanded_D1",
+      "population": "all",
+      "metric": "count_RPS",
+      "value": 0.0407320503477196,
+      "n": 96230
+    },
+    {
+      "model": "M2_expanded_D1",
+      "population": "all",
+      "metric": "any_Brier",
+      "value": 0.0344989856700142,
+      "n": 96230
+    },
+    {
+      "model": "M2_expanded_D1",
+      "population": "all",
+      "metric": "multiple_Brier",
+      "value": 0.0046871292901139,
+      "n": 96230
+    },
+    {
+      "model": "M2_expanded_D1",
+      "population": "all",
+      "metric": "expected_count_MAE",
+      "value": 0.0810236223961776,
+      "n": 96230
+    },
+    {
+      "model": "M2_expanded_D1",
+      "population": "all",
+      "metric": "mean_p_any",
+      "value": 0.0501618906732927,
+      "n": 96230
+    },
+    {
+      "model": "M2_expanded_D1",
+      "population": "all",
+      "metric": "observed_any",
+      "value": 0.047667047698223,
+      "n": 96230
+    },
+    {
+      "model": "M2_expanded_D1",
+      "population": "multi",
+      "metric": "joint_nll",
+      "value": 0.1849057777288223,
+      "n": 61398
+    },
+    {
+      "model": "M2_expanded_D1",
+      "population": "multi",
+      "metric": "count_RPS",
+      "value": 0.0462232922516087,
+      "n": 61398
+    },
+    {
+      "model": "M2_expanded_D1",
+      "population": "multi",
+      "metric": "any_Brier",
+      "value": 0.036454117132947,
+      "n": 61398
+    },
+    {
+      "model": "M2_expanded_D1",
+      "population": "multi",
+      "metric": "multiple_Brier",
+      "value": 0.0073462075570485,
+      "n": 61398
+    },
+    {
+      "model": "M2_expanded_D1",
+      "population": "multi",
+      "metric": "expected_count_MAE",
+      "value": 0.0907152406144513,
+      "n": 61398
+    },
+    {
+      "model": "M2_expanded_D1",
+      "population": "multi",
+      "metric": "mean_p_any",
+      "value": 0.0531660557188557,
+      "n": 61398
+    },
+    {
+      "model": "M2_expanded_D1",
+      "population": "multi",
+      "metric": "observed_any",
+      "value": 0.0513371771067461,
+      "n": 61398
+    },
+    {
+      "model": "M2_expanded_D2",
+      "population": "all",
+      "metric": "joint_nll",
+      "value": 0.1610698906625123,
+      "n": 96230
+    },
+    {
+      "model": "M2_expanded_D2",
+      "population": "all",
+      "metric": "count_RPS",
+      "value": 0.0407226436249662,
+      "n": 96230
+    },
+    {
+      "model": "M2_expanded_D2",
+      "population": "all",
+      "metric": "any_Brier",
+      "value": 0.0344912026454703,
+      "n": 96230
+    },
+    {
+      "model": "M2_expanded_D2",
+      "population": "all",
+      "metric": "multiple_Brier",
+      "value": 0.0046876854830837,
+      "n": 96230
+    },
+    {
+      "model": "M2_expanded_D2",
+      "population": "all",
+      "metric": "expected_count_MAE",
+      "value": 0.0810236223961776,
+      "n": 96230
+    },
+    {
+      "model": "M2_expanded_D2",
+      "population": "all",
+      "metric": "mean_p_any",
+      "value": 0.0502433901930733,
+      "n": 96230
+    },
+    {
+      "model": "M2_expanded_D2",
+      "population": "all",
+      "metric": "observed_any",
+      "value": 0.047667047698223,
+      "n": 96230
+    },
+    {
+      "model": "M2_expanded_D2",
+      "population": "multi",
+      "metric": "joint_nll",
+      "value": 0.1841662424810575,
+      "n": 61398
+    },
+    {
+      "model": "M2_expanded_D2",
+      "population": "multi",
+      "metric": "count_RPS",
+      "value": 0.0462085489549124,
+      "n": 61398
+    },
+    {
+      "model": "M2_expanded_D2",
+      "population": "multi",
+      "metric": "any_Brier",
+      "value": 0.0364419186826415,
+      "n": 61398
+    },
+    {
+      "model": "M2_expanded_D2",
+      "population": "multi",
+      "metric": "multiple_Brier",
+      "value": 0.0073470792865753,
+      "n": 61398
+    },
+    {
+      "model": "M2_expanded_D2",
+      "population": "multi",
+      "metric": "expected_count_MAE",
+      "value": 0.0907152406144513,
+      "n": 61398
+    },
+    {
+      "model": "M2_expanded_D2",
+      "population": "multi",
+      "metric": "mean_p_any",
+      "value": 0.0532937911302452,
+      "n": 61398
+    },
+    {
+      "model": "M2_expanded_D2",
+      "population": "multi",
+      "metric": "observed_any",
+      "value": 0.0513371771067461,
+      "n": 61398
+    }
+  ],
+  "step5_metrics": [
+    {
+      "model": "direct_count",
+      "population": "all",
+      "metric": "count_NLL",
+      "value": 0.1454200330393928,
+      "n": 96230
+    },
+    {
+      "model": "direct_count",
+      "population": "all",
+      "metric": "count_RPS",
+      "value": 0.040808172056989,
+      "n": 96230
+    },
+    {
+      "model": "direct_count",
+      "population": "all",
+      "metric": "any_Brier",
+      "value": 0.0345892274620961,
+      "n": 96230
+    },
+    {
+      "model": "direct_count",
+      "population": "all",
+      "metric": "multiple_Brier",
+      "value": 0.0047060051863056,
+      "n": 96230
+    },
+    {
+      "model": "direct_count",
+      "population": "all",
+      "metric": "expected_count_MAE",
+      "value": 0.0804153306090039,
+      "n": 96230
+    },
+    {
+      "model": "direct_count",
+      "population": "all",
+      "metric": "mean_p_any",
+      "value": 0.0494958197163401,
+      "n": 96230
+    },
+    {
+      "model": "direct_count",
+      "population": "all",
+      "metric": "observed_any",
+      "value": 0.047667047698223,
+      "n": 96230
+    },
+    {
+      "model": "direct_count",
+      "population": "multi",
+      "metric": "count_NLL",
+      "value": 0.1595879513088914,
+      "n": 61398
+    },
+    {
+      "model": "direct_count",
+      "population": "multi",
+      "metric": "count_RPS",
+      "value": 0.046302427763501,
+      "n": 61398
+    },
+    {
+      "model": "direct_count",
+      "population": "multi",
+      "metric": "any_Brier",
+      "value": 0.0365553832609676,
+      "n": 61398
+    },
+    {
+      "model": "direct_count",
+      "population": "multi",
+      "metric": "multiple_Brier",
+      "value": 0.0073757920303298,
+      "n": 61398
+    },
+    {
+      "model": "direct_count",
+      "population": "multi",
+      "metric": "expected_count_MAE",
+      "value": 0.0893281039683412,
+      "n": 61398
+    },
+    {
+      "model": "direct_count",
+      "population": "multi",
+      "metric": "mean_p_any",
+      "value": 0.051481337131546,
+      "n": 61398
+    },
+    {
+      "model": "direct_count",
+      "population": "multi",
+      "metric": "observed_any",
+      "value": 0.0513371771067461,
+      "n": 61398
+    },
+    {
+      "model": "direct_C1",
+      "population": "all",
+      "metric": "any_Brier",
+      "value": 0.0344744443124194,
+      "n": 96230
+    },
+    {
+      "model": "direct_C1",
+      "population": "multi",
+      "metric": "any_Brier",
+      "value": 0.0364867520576738,
+      "n": 61398
+    }
+  ]
+}

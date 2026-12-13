@@ -1,0 +1,22 @@
+{
+  "CRASH": {
+    "sha256": "f00bacc3e42de6ff89e4436f5056d0abeb4f90244c7dafade1377e30d5248714",
+    "member": null,
+    "rows": 110934
+  },
+  "PERSON": {
+    "sha256": "5e322ca6f3740a0fd36addded0531428dcdd951bc0bccba275a8b509366bfa46",
+    "member": null,
+    "rows": 244467
+  },
+  "VEHICLE": {
+    "sha256": "113f622c8c01230ef477442c31cdf7b650d4b3ef11ebe857713157d07005347a",
+    "member": null,
+    "rows": 197736
+  },
+  "ROADWAY": {
+    "sha256": "32b6406c39c7e04b914d61df32af3e98a99d36d5d29952d38521cbf6375565e5",
+    "member": null,
+    "rows": 174323
+  }
+}

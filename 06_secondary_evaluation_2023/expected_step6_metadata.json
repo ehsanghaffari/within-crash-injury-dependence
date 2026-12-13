@@ -1,0 +1,67 @@
+{
+  "version": "6ABC-1.1",
+  "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+  ],
+  "source": "<PROJECT_ROOT>\\Paper\\PennDot_MDT\\Output\\Phase_1_4_Dependence_Pilot\\44bca156a94191b0",
+  "step5": "<PROJECT_ROOT>\\Paper\\PennDot_MDT\\Output\\Phase_5_Relational_Feasibility\\3d31487c5e4b82a8",
+  "source_hashes": {
+    "prep_2016.pkl": "01ee20d616b892dbea8ac0006c824b6d12b9940705ae0783c95ded31fb162932",
+    "prep_2017.pkl": "14e9b3523982afaf2ab06829fbff05d26e967d8327a2e97bc11f000d953f4c2d",
+    "prep_2018.pkl": "8cfbfbc47a1593755c3e776bc1dd63707356754582b17fe6d3143bc47746b8dd",
+    "prep_2019.pkl": "c6505b4437f540e8ee2143d53f6c5b5ce98e78c056c35beade1c66a41317e054",
+    "prep_2020.pkl": "fae9d515dafbee276604ebb40ad63d0def991e677f75a171c216faeee01e4684",
+    "prep_2021.pkl": "e0f6abcd04747ae0474582f1aef6f67442c63adb2c476bfbf45373ed5adc397c",
+    "prep_2022.pkl": "4569e13c2ce75298912a2f3bba3e0d553d5e8b4b70f0be420697d9b50592d05c",
+    "split_2021.csv": "41e4fc8ec6bf7474a750a00d1dffc2d822d17ddd9b1b86d6cf8f3fa3c2f17703",
+    "C1_model.pkl": "13ef9305e979e4f0f9b49f445404c1c2c60306c172a840e1cc3236ed4c1d5bbf",
+    "C1_calibration.pkl": "0b0a9824ba3699470d461cdb1f9e2c095906cbfd725b02bde1dcb647bf39be34",
+    "M2_model.pkl": "feedc679be376ac00d6a8b188ccdea8bf7000d3497a3599d9b643b5916fdea9d",
+    "M2_calibration.pkl": "701f073ad8e6b244744c5aa6298cf3b754be1dad48c70c334489df8869ad568b",
+    "M2_D1.pkl": "988e58e0ae51497dedd5d00e56112541769c68b11852f343cf92867f1f2b3d52",
+    "M2_D2.pkl": "7b1a7c22531c6423b6662be4726dae6997adfef8fff30644f0c66024f33a5128",
+    "M2_expanded_model.pkl": "e75a3bba849a37f8181a1dcf938deed1d9ad0178f974245b6548110f137d260b",
+    "M2_expanded_calibration.pkl": "c55fb463596200d098e52a5fddb4724aaa858e12aa3806f1e8301d4a04eeede5",
+    "M2_expanded_D1.pkl": "f2142cc6b7f2660f42756bd05aa0cd051a20ea48eb1d184a2d4f280f8727def4",
+    "M2_expanded_D2.pkl": "4ebc19d172c8e992f680d277dbb5af0e6dd8d113beb8124add328e1160d0ea15"
+  },
+  "direct_eval_sha256": "874e46166e1902ab7d3fbc1681d07759cc4b08af1f497426ee5cd35636d0717d",
+  "code": {
+    "run_step6.py": "ff873c6d3d54c2c0a9a541af783452f0f3c54c5df8d8884391b238264fa342ab",
+    "classical.py": "2230956ac39f99d7023d9ebfef8ab5e7555056d8efaab09fee822715ca588eca",
+    "run_pilot.py": "8ff0f6583ac1b74ab253725a1c1fab3358af31902dcb4a891cf429b36fda2eab",
+    "run_recovery.py": "fe1bfe4373ea10e74a3451721e9ff02b5b4448e13ffaeb86741f5e5d2bc6173a",
+    "run_step5.py": "a49f6faa868dc1a6f6a53c04137bc94f9ff03e88692c5200bff73c4d94cca483",
+    "audit_source.py": "fe5aa6f841eab8ec2d357b429e213a1014b6350ef6491050b24e180140f6a047",
+    "reference.json": "563c0a2bf99014a2fe4363528f8139a668a0f5c4fdc795e50402fdfde4403b6a",
+    "STEP6_PROTOCOL.md": "37cba21e13e1e3e7710c51554fa79a07c9fba2d43eb47bac275a6b5e2af84499",
+    "step5_reference.json": "5b65f84bab1345d0d2ff56f8f1fcd58e48cac525333b79e505290b47d1e713b0",
+    "expected_source_metadata.json": "e028dbb9873e325e8fcce3bbe9b1b3e3c8d29c410f70451ff76078f28a9c77e8"
+  },
+  "v1_1_settings": {
+    "NI_REL_MARGIN": 0.01,
+    "PAIR_GH": 96,
+    "MIN_CELL": 200,
+    "TOP_K": 3
+  },
+  "threads": 8,
+  "batch_elements": 500000,
+  "sample_per_year": 4000,
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.2",
+    "catboost": "1.2.10",
+    "torch": "2.6.0+cu118",
+    "psutil": "7.0.0"
+  },
+  "python": "3.10.11",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "raw_data_access": false
+}

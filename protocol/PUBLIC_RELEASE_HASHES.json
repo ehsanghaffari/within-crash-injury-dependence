@@ -1,0 +1,135 @@
+{
+  "note": "Journal-targeting prose and redundant documentation removed from the public package. Historical protocol hashes are preserved; exact documented prose-redaction aliases are recognized during archived metadata comparison. Package manifests cover the remaining files. No model or statistical calculation was changed.",
+  "protocols": {
+    "07_confirmatory_evaluation_2024_2025/CONFIRMATORY_PROTOCOL.md": {
+      "original_sha256": "f3847fcceef6cf9a857bc7192f9504f7a5e8fd09e4c4eda7ed65f249a84d0760",
+      "public_sha256": "298b507b5ed543218362dd1d712e6cdf3d5c6ac9e9079cd44375218955126803"
+    },
+    "07_confirmatory_evaluation_2024_2025/STEP6_PROTOCOL.md": {
+      "original_sha256": "7c40dfebb401d663afd1d764639070339d05af546e51e2ac2191ad49f92e4796",
+      "public_sha256": "37cba21e13e1e3e7710c51554fa79a07c9fba2d43eb47bac275a6b5e2af84499"
+    },
+    "06_secondary_evaluation_2023/CONFIRMATORY_PROTOCOL.md": {
+      "original_sha256": "f3847fcceef6cf9a857bc7192f9504f7a5e8fd09e4c4eda7ed65f249a84d0760",
+      "public_sha256": "298b507b5ed543218362dd1d712e6cdf3d5c6ac9e9079cd44375218955126803"
+    },
+    "06_secondary_evaluation_2023/STEP6_PROTOCOL.md": {
+      "original_sha256": "7c40dfebb401d663afd1d764639070339d05af546e51e2ac2191ad49f92e4796",
+      "public_sha256": "37cba21e13e1e3e7710c51554fa79a07c9fba2d43eb47bac275a6b5e2af84499"
+    },
+    "05_final_development_evaluation_2022/CONFIRMATORY_PROTOCOL.md": {
+      "original_sha256": "f3847fcceef6cf9a857bc7192f9504f7a5e8fd09e4c4eda7ed65f249a84d0760",
+      "public_sha256": "298b507b5ed543218362dd1d712e6cdf3d5c6ac9e9079cd44375218955126803"
+    },
+    "05_final_development_evaluation_2022/STEP6_PROTOCOL.md": {
+      "original_sha256": "7c40dfebb401d663afd1d764639070339d05af546e51e2ac2191ad49f92e4796",
+      "public_sha256": "37cba21e13e1e3e7710c51554fa79a07c9fba2d43eb47bac275a6b5e2af84499"
+    },
+    "protocol/CONFIRMATORY_PROTOCOL.md": {
+      "original_sha256": "f3847fcceef6cf9a857bc7192f9504f7a5e8fd09e4c4eda7ed65f249a84d0760",
+      "public_sha256": "298b507b5ed543218362dd1d712e6cdf3d5c6ac9e9079cd44375218955126803",
+      "retained_in_compact_release": false
+    },
+    "04_benchmarks_extensions_2022/STEP6_PROTOCOL.md": {
+      "original_sha256": "7c40dfebb401d663afd1d764639070339d05af546e51e2ac2191ad49f92e4796",
+      "public_sha256": "37cba21e13e1e3e7710c51554fa79a07c9fba2d43eb47bac275a6b5e2af84499"
+    },
+    "02_development_pilot_2022/FREEZE.md": {
+      "original_sha256": "40e0b88e6216b364298447ea300bb5c5d7815880b1e0cdd527bfa024ea8c741b",
+      "public_sha256": "113678c98aad3c4e58cb571f041116c847081f8b685a29bbe9306b9d65b18dfb"
+    },
+    "03_neural_feasibility_2022/STEP5_FREEZE.md": {
+      "original_sha256": "1b445a947d96ea68d7099abedd073270cc89277a3f2e5e9252a8cc052861757d",
+      "public_sha256": "37ac58feed7062e950e71d2dbb5ebaa8dd25a8bab9e4ca6eb5b56205f30ccf5c"
+    },
+    "03_neural_feasibility_2022/FREEZE.md": {
+      "original_sha256": "40e0b88e6216b364298447ea300bb5c5d7815880b1e0cdd527bfa024ea8c741b",
+      "public_sha256": "113678c98aad3c4e58cb571f041116c847081f8b685a29bbe9306b9d65b18dfb"
+    }
+  },
+  "removed_redundant_files": {
+    "07_confirmatory_evaluation_2024_2025/TEST_RESULTS.txt": "66513746824a9c89c9448b2ea058e506f0967eed260269701e26ac92de1713dd",
+    "07_confirmatory_evaluation_2024_2025/TEST_INHERITED_2023.txt": "fa78bf6b075ac67b3561c50c38bc33bc91dba441cf9d8257536f94bc9377d18f",
+    "07_confirmatory_evaluation_2024_2025/README_6FG.md": "5720b739dc77b1ebec380496ba74c0748f5622707262c19dc94354d709a0b49f",
+    "07_confirmatory_evaluation_2024_2025/FINAL_TEST_RESULTS.txt": "cabaa4f75c7be254fdec7c58c5cd2fbcb4fd21b82f5baf7bbe275472a0c570c3",
+    "07_confirmatory_evaluation_2024_2025/TEST_KEY_AMENDMENT_V12.txt": "3450b28a6641cbc0c5720cbb85f7f91834f59bc9be9ee7511098721407789795",
+    "07_confirmatory_evaluation_2024_2025/TEST_6FG_RESULTS.txt": "acf06c49e882faa663c7a4c88f78c9fb9d928b9c3d981299be201b8a61eb5d17",
+    "07_confirmatory_evaluation_2024_2025/README_2023.md": "7ee94509a3fee9dfe52711686a15eb8b0126b294bcc9c907220861edc57d1890",
+    "07_confirmatory_evaluation_2024_2025/TEST_2023_RESULTS.txt": "a267608b22f23a93629e4fdefa3891bc8b4442709babe5dc2393420ca9789f7d",
+    "07_confirmatory_evaluation_2024_2025/README_FINAL.md": "c724d7da682137807c5394ba3a1eea596d841922c32939f370fbad1d6290021d",
+    "04_benchmarks_extensions_2022/TEST_RESULTS.txt": "66513746824a9c89c9448b2ea058e506f0967eed260269701e26ac92de1713dd",
+    "04_benchmarks_extensions_2022/README_STEP6.md": "c00c96eebf4ef2b7e988f8307b93654f132096bba4e36cf95878b0dff15b0ca4",
+    "06_secondary_evaluation_2023/TEST_RESULTS.txt": "66513746824a9c89c9448b2ea058e506f0967eed260269701e26ac92de1713dd",
+    "06_secondary_evaluation_2023/TEST_INHERITED_2023.txt": "fa78bf6b075ac67b3561c50c38bc33bc91dba441cf9d8257536f94bc9377d18f",
+    "06_secondary_evaluation_2023/FINAL_TEST_RESULTS.txt": "cabaa4f75c7be254fdec7c58c5cd2fbcb4fd21b82f5baf7bbe275472a0c570c3",
+    "06_secondary_evaluation_2023/README_2023.md": "7ee94509a3fee9dfe52711686a15eb8b0126b294bcc9c907220861edc57d1890",
+    "06_secondary_evaluation_2023/TEST_2023_RESULTS.txt": "a267608b22f23a93629e4fdefa3891bc8b4442709babe5dc2393420ca9789f7d",
+    "06_secondary_evaluation_2023/README_FINAL.md": "c724d7da682137807c5394ba3a1eea596d841922c32939f370fbad1d6290021d",
+    "protocol/KEY_AMENDMENT_2024.md": "459dcd511e9327aeda2320682b7cb8d1b0e68dca6282ce9dbca313f118723fdc",
+    "protocol/IMPLEMENTATION_AMENDMENT_V11.md": "ab82b9963b23daa4efbc9c843c9118fc24172d0e18eea6b5b1dda922ebd32598",
+    "protocol/CONFIRMATORY_PROTOCOL.md": "298b507b5ed543218362dd1d712e6cdf3d5c6ac9e9079cd44375218955126803",
+    "protocol/PA_SEMANTICS.md": "00e1b1580c81c8d6be21c596d0df492667b3c50abe88ca03b404d994bd2456fd",
+    "protocol/NEURAL_FEASIBILITY_FREEZE.md": "1b445a947d96ea68d7099abedd073270cc89277a3f2e5e9252a8cc052861757d",
+    "protocol/NUMERICAL_RECOVERY_AMENDMENT.md": "e71e66cf3fe57cf94921be6c463e0751dd7a9e844c4d951942d8c752f7cf2b4d",
+    "protocol/SCHEDULE_AMENDMENT.md": "64997efe9143d7069b9e33d2060ae2f0c6cd5aa7c99079765dc1e1eed04055eb",
+    "protocol/FINAL_6FG_PROTOCOL.md": "1320f7d09b4ed399bd1366b8702d582c4926b99fde412070c5c5a106ef4c855c",
+    "protocol/DEVELOPMENT_PILOT_FREEZE.md": "40e0b88e6216b364298447ea300bb5c5d7815880b1e0cdd527bfa024ea8c741b",
+    "protocol/PROTOCOL_FINGERPRINT.json": "d668712e9df03b0261556b5cc10d244d5de68441187adb8c0c36ebcd984635a9",
+    "02_development_pilot_2022/RECOVERY_README.md": "e6fedb651178a9a459d4abf733c59f7967ff483e0cba863ee38b1e420a5b1d96",
+    "05_final_development_evaluation_2022/TEST_RESULTS.txt": "66513746824a9c89c9448b2ea058e506f0967eed260269701e26ac92de1713dd",
+    "05_final_development_evaluation_2022/FINAL_TEST_RESULTS.txt": "cabaa4f75c7be254fdec7c58c5cd2fbcb4fd21b82f5baf7bbe275472a0c570c3",
+    "05_final_development_evaluation_2022/README_FINAL.md": "c724d7da682137807c5394ba3a1eea596d841922c32939f370fbad1d6290021d",
+    "01_phase0_data_audit/README.md": "8bc91200eb3957b9092dcc9b17549ab1109648a4c9b466af255a40ec1d3e92d1",
+    "03_neural_feasibility_2022/README_STEP5.md": "9aded2a66f54f629af3ebc07c38ae67fa7b230e6ba791ee7edf7647312a34afe"
+  },
+  "packaging_source_changes": {
+    "07_confirmatory_evaluation_2024_2025/pathnorm.py": {
+      "previous_sha256": "0094601f41afae555fdbc4a8ad46a6f3214914bbdff6b88fea2a8323428c452a",
+      "public_sha256": "88982bdcf5ae314c3c87616bf4167ea871d05119c1370e0b82e47dba8a53f5f0"
+    },
+    "07_confirmatory_evaluation_2024_2025/run_recovery.py": {
+      "previous_sha256": "fe1bfe4373ea10e74a3451721e9ff02b5b4448e13ffaeb86741f5e5d2bc6173a",
+      "public_sha256": "57071b7f9d837f3ffa2be50aaa87d6ca21ace932a3723510f01c67e4d5252e6c"
+    },
+    "04_benchmarks_extensions_2022/pathnorm.py": {
+      "previous_sha256": "0094601f41afae555fdbc4a8ad46a6f3214914bbdff6b88fea2a8323428c452a",
+      "public_sha256": "88982bdcf5ae314c3c87616bf4167ea871d05119c1370e0b82e47dba8a53f5f0"
+    },
+    "04_benchmarks_extensions_2022/run_recovery.py": {
+      "previous_sha256": "fe1bfe4373ea10e74a3451721e9ff02b5b4448e13ffaeb86741f5e5d2bc6173a",
+      "public_sha256": "57071b7f9d837f3ffa2be50aaa87d6ca21ace932a3723510f01c67e4d5252e6c"
+    },
+    "06_secondary_evaluation_2023/pathnorm.py": {
+      "previous_sha256": "0094601f41afae555fdbc4a8ad46a6f3214914bbdff6b88fea2a8323428c452a",
+      "public_sha256": "88982bdcf5ae314c3c87616bf4167ea871d05119c1370e0b82e47dba8a53f5f0"
+    },
+    "06_secondary_evaluation_2023/run_recovery.py": {
+      "previous_sha256": "fe1bfe4373ea10e74a3451721e9ff02b5b4448e13ffaeb86741f5e5d2bc6173a",
+      "public_sha256": "57071b7f9d837f3ffa2be50aaa87d6ca21ace932a3723510f01c67e4d5252e6c"
+    },
+    "02_development_pilot_2022/pathnorm.py": {
+      "previous_sha256": "0094601f41afae555fdbc4a8ad46a6f3214914bbdff6b88fea2a8323428c452a",
+      "public_sha256": "88982bdcf5ae314c3c87616bf4167ea871d05119c1370e0b82e47dba8a53f5f0"
+    },
+    "02_development_pilot_2022/run_recovery.py": {
+      "previous_sha256": "fe1bfe4373ea10e74a3451721e9ff02b5b4448e13ffaeb86741f5e5d2bc6173a",
+      "public_sha256": "57071b7f9d837f3ffa2be50aaa87d6ca21ace932a3723510f01c67e4d5252e6c"
+    },
+    "05_final_development_evaluation_2022/pathnorm.py": {
+      "previous_sha256": "0094601f41afae555fdbc4a8ad46a6f3214914bbdff6b88fea2a8323428c452a",
+      "public_sha256": "88982bdcf5ae314c3c87616bf4167ea871d05119c1370e0b82e47dba8a53f5f0"
+    },
+    "05_final_development_evaluation_2022/run_recovery.py": {
+      "previous_sha256": "fe1bfe4373ea10e74a3451721e9ff02b5b4448e13ffaeb86741f5e5d2bc6173a",
+      "public_sha256": "57071b7f9d837f3ffa2be50aaa87d6ca21ace932a3723510f01c67e4d5252e6c"
+    },
+    "03_neural_feasibility_2022/pathnorm.py": {
+      "previous_sha256": "0094601f41afae555fdbc4a8ad46a6f3214914bbdff6b88fea2a8323428c452a",
+      "public_sha256": "88982bdcf5ae314c3c87616bf4167ea871d05119c1370e0b82e47dba8a53f5f0"
+    },
+    "03_neural_feasibility_2022/run_recovery.py": {
+      "previous_sha256": "fe1bfe4373ea10e74a3451721e9ff02b5b4448e13ffaeb86741f5e5d2bc6173a",
+      "public_sha256": "57071b7f9d837f3ffa2be50aaa87d6ca21ace932a3723510f01c67e4d5252e6c"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "version": "step5-1.1",
+  "source": "<PROJECT_ROOT>\\Paper\\PennDot_MDT\\Output\\Phase_1_4_Dependence_Pilot\\44bca156a94191b0",
+  "source_hashes": {
+    "prep_2016.pkl": "01ee20d616b892dbea8ac0006c824b6d12b9940705ae0783c95ded31fb162932",
+    "prep_2017.pkl": "14e9b3523982afaf2ab06829fbff05d26e967d8327a2e97bc11f000d953f4c2d",
+    "prep_2018.pkl": "8cfbfbc47a1593755c3e776bc1dd63707356754582b17fe6d3143bc47746b8dd",
+    "prep_2019.pkl": "c6505b4437f540e8ee2143d53f6c5b5ce98e78c056c35beade1c66a41317e054",
+    "prep_2020.pkl": "fae9d515dafbee276604ebb40ad63d0def991e677f75a171c216faeee01e4684",
+    "prep_2021.pkl": "e0f6abcd04747ae0474582f1aef6f67442c63adb2c476bfbf45373ed5adc397c",
+    "prep_2022.pkl": "4569e13c2ce75298912a2f3bba3e0d553d5e8b4b70f0be420697d9b50592d05c",
+    "M2_expanded_model.pkl": "e75a3bba849a37f8181a1dcf938deed1d9ad0178f974245b6548110f137d260b",
+    "M2_expanded_calibration.pkl": "c55fb463596200d098e52a5fddb4724aaa858e12aa3806f1e8301d4a04eeede5",
+    "M2_expanded_D1.pkl": "f2142cc6b7f2660f42756bd05aa0cd051a20ea48eb1d184a2d4f280f8727def4",
+    "M2_expanded_D2.pkl": "4ebc19d172c8e992f680d277dbb5af0e6dd8d113beb8124add328e1160d0ea15",
+    "split_2021.csv": "41e4fc8ec6bf7474a750a00d1dffc2d822d17ddd9b1b86d6cf8f3fa3c2f17703"
+  },
+  "code": {
+    "run_step5.py": "a49f6faa868dc1a6f6a53c04137bc94f9ff03e88692c5200bff73c4d94cca483",
+    "run_pilot.py": "8ff0f6583ac1b74ab253725a1c1fab3358af31902dcb4a891cf429b36fda2eab",
+    "run_recovery.py": "fe1bfe4373ea10e74a3451721e9ff02b5b4448e13ffaeb86741f5e5d2bc6173a",
+    "audit_source.py": "fe5aa6f841eab8ec2d357b429e213a1014b6350ef6491050b24e180140f6a047",
+    "step5_reference.json": "5b65f84bab1345d0d2ff56f8f1fcd58e48cac525333b79e505290b47d1e713b0",
+    "expected_source_metadata.json": "e028dbb9873e325e8fcce3bbe9b1b3e3c8d29c410f70451ff76078f28a9c77e8",
+    "STEP5_FREEZE.md": "1b445a947d96ea68d7099abedd073270cc89277a3f2e5e9252a8cc052861757d"
+  },
+  "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+  ],
+  "device": "cuda",
+  "quadrature_device": "cpu",
+  "threads": 8,
+  "batch_elements": 500000,
+  "seeds": [
+    61723,
+    61724,
+    61725
+  ],
+  "epochs": 20,
+  "batch": 256,
+  "python": "3.10.11",
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.2",
+    "torch": "2.6.0+cu118",
+    "catboost": "1.2.10",
+    "psutil": "7.0.0"
+  },
+  "raw_data_access": false,
+  "platform": "Windows-10-10.0.26300-SP0",
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 3090",
+    "capability": [
+      8,
+      6
+    ],
+    "torch_cuda": "11.8"
+  }
+}

@@ -1,0 +1,7 @@
+numpy>=1.26,<3
+pandas>=2.2,<3
+scipy>=1.12,<2
+catboost>=1.2.7,<2
+psutil>=5.9,<8
+# Required by stages 02 to 07 (CPU build is sufficient)
+torch>=2.4,<3

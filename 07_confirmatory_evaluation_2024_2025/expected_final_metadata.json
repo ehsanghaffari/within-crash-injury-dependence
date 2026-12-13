@@ -1,0 +1,99 @@
+{
+  "version": "6-final-1.1",
+  "protocol_sha256": "298b507b5ed543218362dd1d712e6cdf3d5c6ac9e9079cd44375218955126803",
+  "environment": {
+    "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.2.6",
+      "pandas": "2.2.3",
+      "scipy": "1.15.2",
+      "catboost": "1.2.10",
+      "torch": "2.6.0+cu118",
+      "psutil": "7.0.0"
+    }
+  },
+  "years": [
+    2022
+  ],
+  "source_hashes": {
+    "prep_2016.pkl": "01ee20d616b892dbea8ac0006c824b6d12b9940705ae0783c95ded31fb162932",
+    "prep_2017.pkl": "14e9b3523982afaf2ab06829fbff05d26e967d8327a2e97bc11f000d953f4c2d",
+    "prep_2018.pkl": "8cfbfbc47a1593755c3e776bc1dd63707356754582b17fe6d3143bc47746b8dd",
+    "prep_2019.pkl": "c6505b4437f540e8ee2143d53f6c5b5ce98e78c056c35beade1c66a41317e054",
+    "prep_2020.pkl": "fae9d515dafbee276604ebb40ad63d0def991e677f75a171c216faeee01e4684",
+    "prep_2021.pkl": "e0f6abcd04747ae0474582f1aef6f67442c63adb2c476bfbf45373ed5adc397c",
+    "prep_2022.pkl": "4569e13c2ce75298912a2f3bba3e0d553d5e8b4b70f0be420697d9b50592d05c",
+    "split_2021.csv": "41e4fc8ec6bf7474a750a00d1dffc2d822d17ddd9b1b86d6cf8f3fa3c2f17703",
+    "C1_model.pkl": "13ef9305e979e4f0f9b49f445404c1c2c60306c172a840e1cc3236ed4c1d5bbf",
+    "C1_calibration.pkl": "0b0a9824ba3699470d461cdb1f9e2c095906cbfd725b02bde1dcb647bf39be34",
+    "M2_model.pkl": "feedc679be376ac00d6a8b188ccdea8bf7000d3497a3599d9b643b5916fdea9d",
+    "M2_calibration.pkl": "701f073ad8e6b244744c5aa6298cf3b754be1dad48c70c334489df8869ad568b",
+    "M2_D1.pkl": "988e58e0ae51497dedd5d00e56112541769c68b11852f343cf92867f1f2b3d52",
+    "M2_D2.pkl": "7b1a7c22531c6423b6662be4726dae6997adfef8fff30644f0c66024f33a5128",
+    "M2_expanded_model.pkl": "e75a3bba849a37f8181a1dcf938deed1d9ad0178f974245b6548110f137d260b",
+    "M2_expanded_calibration.pkl": "c55fb463596200d098e52a5fddb4724aaa858e12aa3806f1e8301d4a04eeede5",
+    "M2_expanded_D1.pkl": "f2142cc6b7f2660f42756bd05aa0cd051a20ea48eb1d184a2d4f280f8727def4",
+    "M2_expanded_D2.pkl": "4ebc19d172c8e992f680d277dbb5af0e6dd8d113beb8124add328e1160d0ea15"
+  },
+  "old_evals": {
+    "eval_M2_IND.pkl": "d06384abd461e9b78fdda97dfd8f3478ce85699cc8f902f8b1bb5486d156efa3",
+    "eval_M2_D1.pkl": "349ac53b462ebef8ee69171cd4fae93f20bcba639518682dbd84b97340c8cd19",
+    "eval_M2_D2.pkl": "9a5bf91915dabc97dd61f609e4a836a145f784d8ecaf6f494c676dd403f12b8d",
+    "eval_M2_expanded_IND.pkl": "4b17b9b7cac1ad7db3965284edb5df1951701f5f901b2d0af554fb87b60ec8cf",
+    "eval_M2_expanded_D1.pkl": "8eaa7cd65c17dee11100e3d4757704cc1f95923ff6d571370e0fafeb12a12dfa",
+    "eval_M2_expanded_D2.pkl": "be3fb1d4551a314b67c15b0e9695eca628083390511fa39adac1efa15a98123f"
+  },
+  "geography": {
+    "file_sha256": "a4d2ee68384ea40374ddc5480f979335030da6614e45abeee4fe017a384af79b",
+    "member": null,
+    "rows": 114040,
+    "code_source": "https://gis.penndot.gov/gishub/crashZip/Crash%20Data%20Dictionary%2005.2023.pdf",
+    "diagnostics": {
+      "COUNTY": {
+        "valid": 114040,
+        "missing": 0,
+        "unknown_or_unlisted_placeholder": 0,
+        "invalid": 0,
+        "valid_groups": 67,
+        "excluded_code_counts": {}
+      },
+      "DISTRICT": {
+        "valid": 114040,
+        "missing": 0,
+        "unknown_or_unlisted_placeholder": 0,
+        "invalid": 0,
+        "valid_groups": 11,
+        "excluded_code_counts": {}
+      }
+    },
+    "missing_county": 0,
+    "missing_district": 0
+  },
+  "threads": 8,
+  "code": {
+    "archived_calibrations.json": "75e36aa2c68686ac31aaf68882bf30fbd46dc120707409b9318b9865511f0b0a",
+    "archived_selection_model.json": "e8f41252aec6bec93218365850473330260e73d91bf4cd9f908f191081200789",
+    "audit_source.py": "fe5aa6f841eab8ec2d357b429e213a1014b6350ef6491050b24e180140f6a047",
+    "classical.py": "2230956ac39f99d7023d9ebfef8ab5e7555056d8efaab09fee822715ca588eca",
+    "CONFIRMATORY_PROTOCOL.md": "298b507b5ed543218362dd1d712e6cdf3d5c6ac9e9079cd44375218955126803",
+    "dependence_layer.py": "4a9c7735993d56d34d615f09363c435b8b62fb0da2784d9618c78a0b06580e19",
+    "expected_source_metadata.json": "e028dbb9873e325e8fcce3bbe9b1b3e3c8d29c410f70451ff76078f28a9c77e8",
+    "expected_step6_metadata.json": "94abf9f2f5ec84e177ac25e80bcbb0fd7ee940d81d4527a7f3ce367b8ec16128",
+    "LITERATURE_AUDIT.md": "0f28a7738af4fa3c733ce473bc05a5e7abdcd098e3ec7070cf2a8121f10471a0",
+    "PROTOCOL_FINGERPRINT.json": "d668712e9df03b0261556b5cc10d244d5de68441187adb8c0c36ebcd984635a9",
+    "README_FINAL.md": "c724d7da682137807c5394ba3a1eea596d841922c32939f370fbad1d6290021d",
+    "reference.json": "563c0a2bf99014a2fe4363528f8139a668a0f5c4fdc795e50402fdfde4403b6a",
+    "REVIEW_CHANGES.md": "07c8eff1595fbd0378003a4cffefbb59c47f167fb804e8495f8f303e26e14811",
+    "run_pilot.py": "8ff0f6583ac1b74ab253725a1c1fab3358af31902dcb4a891cf429b36fda2eab",
+    "run_recovery.py": "fe1bfe4373ea10e74a3451721e9ff02b5b4448e13ffaeb86741f5e5d2bc6173a",
+    "run_step5.py": "a49f6faa868dc1a6f6a53c04137bc94f9ff03e88692c5200bff73c4d94cca483",
+    "run_step6.py": "ff873c6d3d54c2c0a9a541af783452f0f3c54c5df8d8884391b238264fa342ab",
+    "run_step6_final.py": "64c00ed7f7071d75c5a32b51e8a118d0adb9958440686c730a95a47ddd996ef5",
+    "step5_reference.json": "5b65f84bab1345d0d2ff56f8f1fcd58e48cac525333b79e505290b47d1e713b0",
+    "STEP6_PROTOCOL.md": "37cba21e13e1e3e7710c51554fa79a07c9fba2d43eb47bac275a6b5e2af84499",
+    "test_final.py": "7f07452c804929eb839f90b56cdecfe39c396c68cb4623f36a36d440912b181e",
+    "test_pilot.py": "ae09fa6cac09e484270b248f4919b4a1417e435ddd8cef07bc5d26e20883253c",
+    "test_step6.py": "da9d9997f7bd4f0369cb591a9a132cd22f354ab609cbc344ddf3abff2a9afe6c"
+  }
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.pkl
+*.parquet
+data/
+output/
+Output/
+*.zip
+.ipynb_checkpoints/
+.DS_Store

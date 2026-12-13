@@ -1,0 +1,138 @@
+{
+  "D1": {
+    "kind": "D1",
+    "theta": [
+      0.877322813135267
+    ],
+    "objective": 0.2269738558007145,
+    "iterations": 1,
+    "n": 31078,
+    "converged": true,
+    "starts": [
+      {
+        "start": 1,
+        "objective": 0.2269738558007145,
+        "converged": true,
+        "projected_gradient": 3.141913353932324e-06,
+        "iterations": 1,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "theta": [
+          0.877322813135267
+        ]
+      }
+    ],
+    "successful_starts": 1,
+    "objective_spread_successful_starts": 0.0,
+    "multistart_stable": null,
+    "bound_indices": [],
+    "q_fit": 64,
+    "q_eval": 96,
+    "quadrature_history": [
+      {
+        "mean_abs_nll": 1.6501441682206294e-06,
+        "relative_abs_nll": 7.270194896796703e-06,
+        "max_abs_nll": 0.02189655911941557,
+        "mean_abs_rps": 4.666015808134822e-09,
+        "relative_abs_rps": 8.36854252191562e-08,
+        "max_abs_rps": 2.6661421873797053e-05,
+        "max_any": 3.3990269529882156e-05,
+        "max_multiple": 0.0001500438743294863,
+        "max_tv": 0.002352286107861532,
+        "max_mean_error": 1.8762769116165146e-13,
+        "max_person_error": 4.707345624410664e-14,
+        "n_crashes": 31078,
+        "largest_roster": 42,
+        "q_fit": 40,
+        "q_reference": 64,
+        "max_abs_objective_diff": 9.644575461043026e-07,
+        "max_projected_gradient": 3.148772788064136e-06,
+        "passed": false
+      },
+      {
+        "mean_abs_nll": 6.389977492233382e-08,
+        "relative_abs_nll": 2.8152928121813194e-07,
+        "max_abs_nll": 0.0013002861678756972,
+        "mean_abs_rps": 1.0180881799230213e-10,
+        "relative_abs_rps": 1.8259505696552536e-09,
+        "max_abs_rps": 9.35145112901381e-07,
+        "max_any": 2.5011863571400283e-06,
+        "max_multiple": 1.0173732888252296e-05,
+        "max_tv": 0.0006140418842358209,
+        "max_mean_error": 8.881784197001252e-16,
+        "max_person_error": 3.3306690738754696e-16,
+        "n_crashes": 31078,
+        "largest_roster": 42,
+        "q_fit": 64,
+        "q_reference": 96,
+        "max_abs_objective_diff": 4.104919112957184e-08,
+        "max_projected_gradient": 2.901241546449107e-06,
+        "passed": true
+      }
+    ]
+  },
+  "D2": {
+    "kind": "D2",
+    "theta": [
+      1.4510756469703885,
+      0.5811206498811202
+    ],
+    "objective": 0.2243711035807886,
+    "iterations": 8,
+    "n": 31078,
+    "converged": true,
+    "starts": [
+      {
+        "start": 1,
+        "objective": 0.22437110358300735,
+        "converged": true,
+        "projected_gradient": 5.133430280856999e-08,
+        "iterations": 8,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "theta": [
+          1.4512058738681364,
+          0.5811221304164494
+        ]
+      },
+      {
+        "start": 2,
+        "objective": 0.2243711035807886,
+        "converged": true,
+        "projected_gradient": 1.724107279166276e-08,
+        "iterations": 8,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "theta": [
+          1.4510756469703885,
+          0.5811206498811202
+        ]
+      }
+    ],
+    "successful_starts": 2,
+    "objective_spread_successful_starts": 2.2187529591377597e-12,
+    "multistart_stable": null,
+    "bound_indices": [],
+    "q_fit": 40,
+    "q_eval": 64,
+    "quadrature_history": [
+      {
+        "mean_abs_nll": 1.6194131860391336e-08,
+        "relative_abs_nll": 7.217565381367309e-08,
+        "max_abs_nll": 0.00025573996451733194,
+        "mean_abs_rps": 2.9927043230445156e-10,
+        "relative_abs_rps": 5.367573279158157e-09,
+        "max_abs_rps": 3.048707432729003e-06,
+        "max_any": 3.6113753169031426e-06,
+        "max_multiple": 9.728589784763209e-06,
+        "max_tv": 0.0002178139330018337,
+        "max_mean_error": 3.1745717166131726e-11,
+        "max_person_error": 8.041900478872321e-12,
+        "n_crashes": 31078,
+        "largest_roster": 42,
+        "q_fit": 40,
+        "q_reference": 64,
+        "max_abs_objective_diff": 1.0565232161363625e-08,
+        "max_projected_gradient": 2.2353580331202494e-07,
+        "passed": true
+      }
+    ]
+  }
+}

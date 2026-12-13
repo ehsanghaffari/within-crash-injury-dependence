@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-11",
+  "status": "design_frozen_no_protected_data_access",
+  "protocol_sha256": "298b507b5ed543218362dd1d712e6cdf3d5c6ac9e9079cd44375218955126803",
+  "external_registration": false,
+  "note": "Local file fingerprint; no OSF or git timestamp claimed. Confirmatory executable is not included.",
+  "previous_protocol_sha256": "2f8e9eb3ead6a93a8b4a388e44accf2ffe54cceb698b00938debec029684a634",
+  "version": "1.1",
+  "amendment": "Endpoint population terminology, undefined NI handling, geographic code validation and enforcement of existing coherence checks; no model, data split or scientific threshold changes."
+}
